@@ -55,6 +55,7 @@ The selection of online courses for ML for trading is very poor in my opinion.
 * Quantsportal, Jacques Joubert's Blog [[Link]](http://www.quantsportal.com/blog-page/)
 * Blackarbs blog [[Link]](http://www.blackarbs.com/blog/)
 * Hardikp, Hardik Patel blog [[Link]](https://www.hardikp.com/)
+* Nandai Quant & Macro Research Portal Blueprint (6.59 ms 100M-point rollups, licensed Hyperliquid/dYdX v4 feeds) [[Link]](https://nandai.org/blueprints/quant-macro-research-portal-blueprint)
 
 ## Interviews
 * :star: Chat with Traders EP042 - Machine learning for algorithmic trading with Bert Mouler [[Link]](https://www.youtube.com/watch?v=i8FNO8r7PaE)
