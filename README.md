@@ -152,5 +152,5 @@ Amin Hedayati et al. - Stock Market Index Prediction Using Artificial Neural Net
 * deep_portfolio - Use Reinforcement Learning and Supervised learning to Optimize portfolio allocation [[Link]](https://github.com/deependersingla/deep_portfolio)
 * Deep-Reinforcement-Learning-in-Stock-Trading - Using deep actor-critic model to learn best strategies in pair trading [[Link]](https://github.com/shenyichen105/Deep-Reinforcement-Learning-in-Stock-Trading)
 * Stock-Price-Prediction-LSTM - OHLC Average Prediction of Apple Inc. Using LSTM Recurrent Neural Network [[Link]](https://github.com/NourozR/Stock-Price-Prediction-LSTM)
-
-
+* [QuantMCP OSS](https://github.com/233333hi/quantmcp-oss) - Pure-stdlib read-only MCP server with 7 deterministic portfolio math tools (VaR/CVaR, Sharpe/Sortino, fractional Kelly log-growth, cash-and-carry basis).
+* [PolyArb OSS](https://github.com/233333hi/polyarb-oss) - Pure-stdlib read-only prediction-market arbitrage & calibration math engine (cross-venue YES/NO arb, NegRisk sum-check, Half-Kelly, Murphy Brier decomposition).
