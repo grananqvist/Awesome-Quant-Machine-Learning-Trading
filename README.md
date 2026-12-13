@@ -152,5 +152,4 @@ Amin Hedayati et al. - Stock Market Index Prediction Using Artificial Neural Net
 * deep_portfolio - Use Reinforcement Learning and Supervised learning to Optimize portfolio allocation [[Link]](https://github.com/deependersingla/deep_portfolio)
 * Deep-Reinforcement-Learning-in-Stock-Trading - Using deep actor-critic model to learn best strategies in pair trading [[Link]](https://github.com/shenyichen105/Deep-Reinforcement-Learning-in-Stock-Trading)
 * Stock-Price-Prediction-LSTM - OHLC Average Prediction of Apple Inc. Using LSTM Recurrent Neural Network [[Link]](https://github.com/NourozR/Stock-Price-Prediction-LSTM)
-
-
+* ThsFund-Skill - Official Tonghuashun iFund AI agent skill for China OTC mutual fund portfolio diagnostics, <7-day 1.5% redemption-fee alerts, and human-confirmed 0%-fee wallet subscriptions [[Link]](https://github.com/Hithink-Tech-Org/ThsFund-Skill)
