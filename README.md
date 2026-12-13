@@ -121,6 +121,7 @@ Amin Hedayati et al. - Stock Market Index Prediction Using Artificial Neural Net
 * TradzQAI [[Link]](https://github.com/kkuette/TradzQAI)
 
 ## Code
+- [FTL (Solana 37-DEX LP Firehose & Atomic Composer)](https://github.com/staccDOTsol/ftl) - Real-time 37-DEX Solana liquidity firehose, 55 pay-per-call x402 v2 DeFi/LP analytics & atomic Composer micro-APIs (`https://ftl.holosol.xyz`), and hosted MCP server (`xyz.holosol/ftl-composer`).
 * QTradeX - A powerful and flexible Python framework for designing, backtesting, optimizing, and deploying algotrading bots [[Link]](https://github.com/squidKid-deluxe/QTradeX-Algo-Trading-SDK)
 * marketneutral - pairs trading with ML [[Link]](https://github.com/marketneutral/pairs-trading-with-ML)
 * BlackArbsCEO - Advances in Financial Machine Learning Exercises [[Link]](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises)
