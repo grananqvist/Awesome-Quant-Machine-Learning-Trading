@@ -124,6 +124,7 @@ Amin Hedayati et al. - Stock Market Index Prediction Using Artificial Neural Net
 * QTradeX - A powerful and flexible Python framework for designing, backtesting, optimizing, and deploying algotrading bots [[Link]](https://github.com/squidKid-deluxe/QTradeX-Algo-Trading-SDK)
 * marketneutral - pairs trading with ML [[Link]](https://github.com/marketneutral/pairs-trading-with-ML)
 * BlackArbsCEO - Advances in Financial Machine Learning Exercises [[Link]](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises)
+* Chief Index SEC CEO Benchmarks - Survivorship-bias-free US SEC CEO tenure, Form 8-K event return, and Say-vs-Do benchmark CSVs plus executed Python notebook (CC BY 4.0 / MIT) [[Link]](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks) [[Scorecard]](https://chiefindex.com/tools/ceo-scorecard)
 * mlfinlab - Package for Advances in Financial Machine Learning [[Link]](https://github.com/hudson-and-thames)
 * MachineLearningStocks - Using python and scikit-learn to make stock predictions [[Link]](https://github.com/robertmartin8/MachineLearningStocks)
 * AlphaAI - Use unsupervised and supervised learning to predict stocks [[Link]](https://github.com/VivekPa/AlphaAI)
