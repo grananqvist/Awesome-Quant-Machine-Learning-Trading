@@ -154,3 +154,5 @@ Amin Hedayati et al. - Stock Market Index Prediction Using Artificial Neural Net
 * Stock-Price-Prediction-LSTM - OHLC Average Prediction of Apple Inc. Using LSTM Recurrent Neural Network [[Link]](https://github.com/NourozR/Stock-Price-Prediction-LSTM)
 
 
+
+* Ours v1 MCP - Non-custodial BNB Smart Chain (`chainId: 56`, DefiLlama-indexed) & free 10M USDC testnet (`chainId: 97`) perpetual DEX & 24/7 Gold launchpad MCP server (48/50 tools) and agent skills for algorithmic trading [[Link]](https://github.com/oursmemeg-dev/ours-mcp)
